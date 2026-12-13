@@ -12,7 +12,7 @@ const Timeline: React.FC<TimelineProps> = ({ events }) => {
         <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
         </svg>
-        <h3 className="uppercase tracking-wider font-bold">Temporal Analysis</h3>
+        <h3 className="uppercase tracking-wider font-bold">Temporal Analysis</h3> {/* Temporal Analysis feature */}
       </div>
 
       <div className="relative border-l border-gray-700 ml-3">
